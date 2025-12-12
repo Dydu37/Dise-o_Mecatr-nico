@@ -1,0 +1,59 @@
+h1{
+    color: rgba(13, 136, 13, 0.734);
+}
+
+h2{
+    color: rgb(121, 15, 15);
+}
+
+#ctrl_auto_h2{
+    color: rgb(46, 46, 216);
+}
+
+.Botones_direccion{
+    background-color: rgb(14, 97, 14); /* COLOR DEL FONDO */
+    color: white;   /* COLOR DE LETRAS */
+    border-radius: 12px; /* BORDES */
+    padding: 10px;       /* CUAN GRANDE ES EL CUADRO */   
+    margin: 20px 0px 20px 0px;        /* MARGEN */
+    border-width: 8px;  /* TAMAÑO BORDES */
+    border-color: rgb(139, 30, 30); /* COLOR BORDES */
+    font-size: 16;
+}
+
+.caja{
+    display: flex;
+    border: 2px solid black;
+    padding: 20px;
+    margin: 10px;
+    background-color: lightblue;
+    text-align: center;
+}
+
+.contenedor{
+    height: 400px;
+    width: 800px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    align-items: center;
+    
+
+    background-color: lightsteelblue;
+    border-width: 3px;
+    border-color: black;
+    border-style: solid;
+}
+
+#logo_img_navbar{
+    height: 80px;
+    width: auto;
+}
+
+#navbar{
+    background-color: lightblue;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    padding-left: 20px;
+}
